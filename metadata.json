@@ -1,0 +1,6 @@
+{
+  "name": "inderpreet bandaria",
+  "description": "A mobile-first, responsive Flappy Bird-style game with smooth physics and retro arcade feel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

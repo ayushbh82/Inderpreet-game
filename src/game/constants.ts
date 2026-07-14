@@ -1,0 +1,9 @@
+export const CANVAS_WIDTH = 480;
+export const CANVAS_HEIGHT = 800;
+export const BIRD_SIZE = 40;
+export const GRAVITY = 0.2;
+export const JUMP_STRENGTH = -4.5;
+export const PIPE_WIDTH = 80;
+export const PIPE_GAP = 220;
+export const PIPE_SPEED = 2;
+export const SPIKE_HEIGHT = 30;
